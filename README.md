@@ -35,6 +35,8 @@
 
 ## المناطق | Area-to-service navigation
 
+[دليل المناطق ومصفوفة اختيار الخدمة / Area directory and property decision matrix](AREA-DIRECTORY.md)
+
 | المنطقة / Area | دليل محلي مباشر | الصرف الصحي | الآفات |
 |---|---|---|---|
 | مدينة أم القيوين / Umm Al Quwain City | [دليل العقار الخاص بالمدينة](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-city-property-services/) | [دليل الإمارة](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-drainage-services/) | [دليل الإمارة](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-pest-control-services/) |
