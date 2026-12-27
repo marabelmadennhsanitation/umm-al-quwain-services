@@ -80,3 +80,12 @@ Property owners can use the following English guides to document symptoms, check
 - [طلب تنسيق موعد عبر واتساب | Appointment enquiry](https://wa.me/971526480547)
 
 هذا المستودع دليل تنقّل ومعلومات فنية عامة، وليس دليلًا على اعتماد أو ترخيص بلدي أو توافر خدمة فورية أو ترتيب في نتائج البحث. المعاينات حسب الموعد والتوافر ونطاق العمل المسموح به.
+
+
+## أدلة منشورة على Reddit | Published UAE-wide guides
+
+هذه منشورات تعليمية لمأرب المدينة على حساب u/maribsanitation1 تغطي الإمارات السبع وتشمل رابط الخدمة المباشر الخاص بأم القيوين؛ وليست منشورات محلية حصرية. / These UAE-wide posts include an exact Umm Al Quwain service-page link.
+
+- [تسليك المجاري | Drain unblocking — Reddit](https://www.reddit.com/r/u_maribsanitation1/comments/1yude6d/) — يتضمن [صفحة تسليك المجاري في أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-drain-unblocking/).
+- [مكافحة النمل الأبيض | Termite inspection — Reddit](https://www.reddit.com/r/u_maribsanitation1/comments/1yudjem/) — يتضمن [صفحة فحص النمل الأبيض في أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-termite-inspection/).
+- [مكافحة القوارض | Rodent control — Reddit](https://www.reddit.com/r/u_maribsanitation1/comments/1yudmzj/) — يتضمن [صفحة مكافحة القوارض في أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-rodent-control/).
