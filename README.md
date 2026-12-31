@@ -89,3 +89,13 @@ Property owners can use the following English guides to document symptoms, check
 - [تسليك المجاري | Drain unblocking — Reddit](https://www.reddit.com/r/u_maribsanitation1/comments/1yude6d/) — يتضمن [صفحة تسليك المجاري في أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-drain-unblocking/).
 - [مكافحة النمل الأبيض | Termite inspection — Reddit](https://www.reddit.com/r/u_maribsanitation1/comments/1yudjem/) — يتضمن [صفحة فحص النمل الأبيض في أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-termite-inspection/).
 - [مكافحة القوارض | Rodent control — Reddit](https://www.reddit.com/r/u_maribsanitation1/comments/1yudmzj/) — يتضمن [صفحة مكافحة القوارض في أم القيوين](https://mustafahhvghmu-lmpoq.wordpress.com/umm-al-quwain-rodent-control/).
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — أم القيوين: انسداد الخط أم امتلاء البيارة الخاصة؟](https://www.reddit.com/user/maribsanitation1/comments/1yvqn0u/)
+- [Reddit — أم القيوين: فحص محيط الفيلا](https://www.reddit.com/user/maribsanitation1/comments/1yuk41y/)
+- [X — تسليك المجاري في أم القيوين](https://x.com/i/status/2137966161778315629)
+- [X — فحص النمل الأبيض في أم القيوين](https://x.com/i/status/2138221623702614487)
